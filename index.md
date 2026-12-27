@@ -8,14 +8,27 @@ This policy explains how the mobile game Mergami: Crane Fold ("the game") handle
 
 - You do not need an account, and we do not ask for your name, email address or phone number.
 - Your game progress is saved on your device. We do not run a server that receives it.
+- The world leaderboard is optional. If you use it, Google Play Games or Apple Game Center receives your scores and shows them with your player name.
 - The game shows ads from Google AdMob. Google collects some data from your device to do this. If you buy "Remove ads", the game stops requesting ads.
 - If you buy "Remove ads", Google Play or the Apple App Store handles the payment. We never see your card details.
 
 ## Information saved on your device
 
-The game saves your current games, best scores, number of cranes folded, sound setting and whether you have bought "Remove ads". We do not receive this information.
+The game saves your current games, best scores, number of cranes folded, sound setting and whether you have used the leaderboard and bought "Remove ads". We do not receive this information, except for scores you send to the leaderboard as described below.
 
 If backup is turned on for your device, Google or Apple may include it in your own device backup. You can delete it by clearing the game's data in your device settings or by uninstalling the game. A copy may remain in your backup until you remove it there.
+
+## Leaderboard
+
+The leaderboard is run by Google Play Games on Android and by Game Center on iPhone and iPad. When you open it for the first time and sign in, the game sends your best scores for free play and the daily sheet to that service, and later sends new best scores automatically.
+
+- Other players can see your scores with your player name and picture, depending on the privacy settings of your Google Play Games or Game Center profile. We can see them there too.
+- The game receives your player name and player ID from the service to sign you in. It does not store them, and we do not run a server that receives them.
+- On Android, Google Play Games may sign you in automatically when the game starts if you already have a profile. No scores are sent until you open the leaderboard.
+
+To stop, sign out of Game Center in your device settings, or turn off automatic sign-in or delete the game's data in your Google Play Games settings. To have your scores removed, use those settings or contact us.
+
+Google and Apple handle this data under the [Google Privacy Policy](https://policies.google.com/privacy) and [Apple's Game Center privacy information](https://www.apple.com/legal/privacy/data/en/game-center/).
 
 ## Advertising
 
@@ -45,11 +58,11 @@ Google Play or the Apple App Store processes purchases under its own privacy pol
 
 ## Legal basis
 
-Where the GDPR or similar law applies, personalized advertising relies on your consent. Processing needed to deliver a purchase relies on our contract with you.
+Where the GDPR or similar law applies, personalized advertising relies on your consent. Processing needed to deliver a purchase or to run the leaderboard you asked for relies on our contract with you.
 
 ## Data retention
 
-We do not keep a database of players. Information on your device stays there until you delete it. Google keeps advertising data according to its own [retention policy](https://policies.google.com/technologies/retention).
+We do not keep a database of players. Information on your device stays there until you delete it. Leaderboard scores stay with Google or Apple until they are removed. Google keeps advertising data according to its own [retention policy](https://policies.google.com/technologies/retention).
 
 ## Your rights
 
