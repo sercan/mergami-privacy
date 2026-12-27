@@ -57,7 +57,7 @@ Depending on where you live, you may have the right to access, correct or delete
 
 ## Children
 
-The game is intended for players aged 13 and over. It is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child has given us personal data, please contact us.
+The game is intended for players aged 16 and over. It is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child has given us personal data, please contact us.
 
 ## Changes
 
